@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+    <Platform Condition="'$(Platform)' == ''">x64</Platform>
+    <ProjectGuid>{47E017E4-26C5-4215-BD88-B02CC167D3F5}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CH270Monitor</RootNamespace>
+    <AssemblyName>CH270Monitor</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <CodePage>65001</CodePage>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>CH270Monitor.ico</ApplicationIcon>
+    <OutputPath>..\..\bin\$(Configuration)\</OutputPath>
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+    <DebugSymbols Condition="'$(Configuration)' == 'Debug'">true</DebugSymbols>
+    <Dependencies>..\..\.packages</Dependencies>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="LibreHardwareMonitorLib">
+      <HintPath>$(Dependencies)\LibreHardwareMonitorLib.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Compile Include="Core.cs" />
+    <Compile Include="Display.cs" />
+    <Compile Include="Monitor.cs" />
+    <Compile Include="Sensors.cs" />
+    <Compile Include="Tray.cs" />
+    <None Include="CH270Monitor.ico" />
+    <None Include="app.manifest" />
+    <None Include="config.json" />
+    <Content Include="..\..\scripts\Stop.cmd">
+      <Link>Stop.cmd</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\licenses\*.txt">
+      <Link>licenses\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- HidSharp targets .NET 3.5. Resolve its framework references against the CLR 4 runtime. -->
+  <PropertyGroup>
+    <AutoUnifyAssemblyReferences>true</AutoUnifyAssemblyReferences>
+  </PropertyGroup>
+  <Target Name="AfterBuild">
+    <ItemGroup>
+      <RuntimeDependencies Include="$(Dependencies)\*.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(RuntimeDependencies)" DestinationFolder="$(OutputPath)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="config.json" DestinationFolder="$(OutputPath)" Condition="!Exists('$(OutputPath)config.json')" />
+  </Target>
+</Project>

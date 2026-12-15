@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+# Keep vendor license notices byte-for-byte, including their original line endings.
+licenses/** -text -whitespace

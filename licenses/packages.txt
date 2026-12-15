@@ -1,0 +1,10 @@
+BlackSharp.Core 1.0.7 MPL-2.0 Florian K. https://github.com/Blacktempel/BlackSharp https://www.nuget.org/packages/BlackSharp.Core/1.0.7
+LibreHardwareMonitorLib 0.9.6 MPL-2.0 LibreHardwareMonitor https://github.com/LibreHardwareMonitor/LibreHardwareMonitor https://www.nuget.org/packages/LibreHardwareMonitorLib/0.9.6
+HidSharp 2.6.4 LICENSE.txt Copyright 2010-2025 James Bellinger https://software.seekye.com/hidsharp https://www.nuget.org/packages/HidSharp/2.6.4
+System.Memory 4.6.3 MIT © Microsoft Corporation. All rights reserved. https://github.com/dotnet/maintenance-packages https://www.nuget.org/packages/System.Memory/4.6.3
+System.Threading.AccessControl 10.0.3 MIT © Microsoft Corporation. All rights reserved. https://dot.net/ https://www.nuget.org/packages/System.Threading.AccessControl/10.0.3
+System.Buffers 4.6.1 MIT © Microsoft Corporation. All rights reserved. https://github.com/dotnet/maintenance-packages https://www.nuget.org/packages/System.Buffers/4.6.1
+System.Numerics.Vectors 4.6.1 MIT © Microsoft Corporation. All rights reserved. https://github.com/dotnet/maintenance-packages https://www.nuget.org/packages/System.Numerics.Vectors/4.6.1
+System.Runtime.CompilerServices.Unsafe 6.1.2 MIT © Microsoft Corporation. All rights reserved. https://github.com/dotnet/maintenance-packages https://www.nuget.org/packages/System.Runtime.CompilerServices.Unsafe/6.1.2
+DiskInfoToolkit 1.1.2 MPL-2.0 Florian K. https://github.com/Blacktempel/DiskInfoToolkit https://www.nuget.org/packages/DiskInfoToolkit/1.1.2
+RAMSPDToolkit-NDD 1.4.2 MPL-2.0 Florian K. https://github.com/Blacktempel/RAMSPDToolkit https://www.nuget.org/packages/RAMSPDToolkit-NDD/1.4.2

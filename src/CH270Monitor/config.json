@@ -1,0 +1,8 @@
+﻿{
+  "mode": "alternate",
+  "frequencySeconds": 5,
+  "fanSeconds": 5,
+  "refreshMs": 1000,
+  "clock": "average",
+  "fan": "CPU Fan"
+}

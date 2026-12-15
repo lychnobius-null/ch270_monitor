@@ -1,0 +1,21 @@
+# Local builds and restored NuGet assemblies
+/bin/
+obj/
+.packages/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.nupkg
+
+# Local settings, logs and editor state
+*.log
+*.log.old
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+__pycache__/
+Thumbs.db
+.DS_Store
